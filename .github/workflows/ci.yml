@@ -17,5 +17,10 @@ jobs:
           cache: true
       - run: vp install --frozen-lockfile
       - run: npm run check
+      - name: Inspect the stylesheet formatter change
+        if: failure()
+        run: |
+          ./node_modules/.bin/oxfmt --write public/styles.css
+          git diff -- public/styles.css
       - run: npm test
       - run: npm run build
