@@ -15,14 +15,7 @@
   --technology-soft: #dcd8ef;
   --yellow: #f1c75b;
   --shadow: 0 1.3rem 3.8rem rgb(7 17 22 / 24%);
-  font-family:
-    Inter,
-    "BIZ UDPGothic",
-    "Yu Gothic UI",
-    Meiryo,
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: Inter, "BIZ UDPGothic", "Yu Gothic UI", Meiryo, system-ui, -apple-system, sans-serif;
   font-synthesis: none;
 }
 
